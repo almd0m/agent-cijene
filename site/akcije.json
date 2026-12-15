@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:32+01:00",
+ "generated_at": "2026-12-15T02:29+01:00",
  "min_discount": 30.0,
  "groups": [
   "Bebe i djeca",
@@ -122,7 +122,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -208,8 +208,8 @@
   },
   {
    "store": "Idea",
-   "product_id": "b2db164edf8a",
-   "name": "DEON deterdžent za pranje veša više vrsta 3kg",
+   "product_id": "fd07230fbc45",
+   "name": "PALOMA toalet papir troslojni 10kom",
    "group": "Domaćinstvo i čišćenje",
    "category": "Domaćinstvo i čišćenje",
    "regular_price": 4.85,
@@ -317,6 +317,22 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=42",
    "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "c285cdb0dc6a",
+   "name": "OSVJEŽAVAJUĆE PIĆE pomorandža, multivitamin Juicy fruits 1,5l",
+   "group": "Piće",
+   "category": "Piće",
+   "regular_price": 2.25,
+   "sale_price": 0.99,
+   "discount_pct": 56.0,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=39",
+   "card_required": false,
    "is_new": true,
    "suspicious": false
   },
@@ -333,7 +349,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=43",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -354,8 +370,8 @@
   },
   {
    "store": "Idea",
-   "product_id": "856979a81bef",
-   "name": "NIVEA kupka više vrsta 750ml",
+   "product_id": "82f51baeed29",
+   "name": "GARNIER dezodorans, roll on više vrsta 50ml, 150ml",
    "group": "Lična higijena",
    "category": "Lična higijena",
    "regular_price": 5.99,
@@ -365,7 +381,23 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=10",
    "card_required": false,
-   "is_new": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "87488",
+   "name": "Mini pileća kobasica 350 g Yuhor",
+   "group": "Meso i riba",
+   "category": "Viršle i kobasice",
+   "regular_price": 1.65,
+   "sale_price": 0.75,
+   "discount_pct": 54.6,
+   "valid_to": "2026-12-19",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/3983",
+   "card_required": false,
+   "is_new": true,
    "suspicious": false
   },
   {
@@ -433,6 +465,22 @@
    "suspicious": false
   },
   {
+   "store": "Voli",
+   "product_id": "169472",
+   "name": "Frutek Kašica Pouch-Breskva Jogurt 100g Fructal",
+   "group": "Mliječni proizvodi i jaja",
+   "category": "Kašice i sokići",
+   "regular_price": 1.45,
+   "sale_price": 0.69,
+   "discount_pct": 52.4,
+   "valid_to": "2026-12-31",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/6384",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
    "store": "Idea",
    "product_id": "2dfd8cea05cf",
    "name": "IZLETNIČKA KOBASICA Topola kg",
@@ -445,7 +493,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=2",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -461,29 +509,13 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
-   "product_id": "fa5152b1fcdb",
-   "name": "PALOMA toalet papir green tea, pure white troslojni 10kom",
-   "group": "Domaćinstvo i čišćenje",
-   "category": "Domaćinstvo i čišćenje",
-   "regular_price": 6.09,
-   "sale_price": 2.99,
-   "discount_pct": 50.9,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=11",
-   "card_required": false,
    "is_new": false,
    "suspicious": false
   },
   {
    "store": "Idea",
-   "product_id": "d110eeab48bd",
-   "name": "PALOMA toalet papir troslojni 10kom",
+   "product_id": "31cc5e7bccf3",
+   "name": "PALOMA toalet papir pure white, green tea troslojni 10kom",
    "group": "Domaćinstvo i čišćenje",
    "category": "Domaćinstvo i čišćenje",
    "regular_price": 6.09,
@@ -530,8 +562,8 @@
   },
   {
    "store": "Idea",
-   "product_id": "3dbc9d390b07",
-   "name": "VOĆNI NEKTAR više vrsta Fructal 1l",
+   "product_id": "bb4168a90f64",
+   "name": "ENERGETSKO PIĆE više vrsta Ultra 250ml",
    "group": "Piće",
    "category": "Piće",
    "regular_price": 0.79,
@@ -546,22 +578,6 @@
   },
   {
    "store": "Voli",
-   "product_id": "169472",
-   "name": "Frutek Kašica Pouch-Breskva Jogurt 100g Fructal",
-   "group": "Mliječni proizvodi i jaja",
-   "category": "Kašice i sokići",
-   "regular_price": 1.39,
-   "sale_price": 0.69,
-   "discount_pct": 50.4,
-   "valid_to": "2026-12-31",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/6384",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Voli",
    "product_id": "147586",
    "name": "Gel za tuširanje Creme care 750 ml Nivea",
    "group": "Lična higijena",
@@ -569,7 +585,7 @@
    "regular_price": 6.99,
    "sale_price": 3.49,
    "discount_pct": 50.1,
-   "valid_to": "2026-12-12",
+   "valid_to": "2027-01-12",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/1319",
    "card_required": false,
@@ -585,7 +601,7 @@
    "regular_price": 6.99,
    "sale_price": 3.49,
    "discount_pct": 50.1,
-   "valid_to": "2026-12-12",
+   "valid_to": "2027-01-12",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/1",
    "card_required": false,
@@ -625,6 +641,38 @@
    "is_new": false,
    "suspicious": false,
    "stale_since": "2026-11-08"
+  },
+  {
+   "store": "Cosmetics",
+   "product_id": "156498",
+   "name": "ARMAF odyssey candee EDP 100ML",
+   "group": "Parfemi",
+   "category": "Parfimisani proizvodi za muškarce",
+   "regular_price": 65.0,
+   "sale_price": 32.5,
+   "discount_pct": 50.0,
+   "valid_to": "2027-03-31",
+   "unit": "100ML",
+   "url": "https://cosmetics-market.com/products/armaf-odyssey-candee-edp-100ml/156498",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
+   "product_id": "141099",
+   "name": "ARMANI men edt 50ML",
+   "group": "Parfemi",
+   "category": "Parfimisani proizvodi za muškarce",
+   "regular_price": 82.0,
+   "sale_price": 41.0,
+   "discount_pct": 50.0,
+   "valid_to": "2027-03-31",
+   "unit": "50ML",
+   "url": "https://cosmetics-market.com/products/armani-men-edt-50ml/141099",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
   },
   {
    "store": "Cosmetics",
@@ -800,6 +848,38 @@
    "url": "https://cosmetics-market.com/products/calvin-klein-set-one-edt-50ml-gel-za-tusiranje-100ml/161205",
    "card_required": false,
    "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
+   "product_id": "127363",
+   "name": "CERRUTI 1881 silver 30 years  edition 50ML",
+   "group": "Parfemi",
+   "category": "Parfimisani proizvodi za muškarce",
+   "regular_price": 64.5,
+   "sale_price": 32.25,
+   "discount_pct": 50.0,
+   "valid_to": "2027-03-31",
+   "unit": "50ML",
+   "url": "https://cosmetics-market.com/products/cerruti-1881-silver-30-years-edition-50ml/127363",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
+   "product_id": "92966",
+   "name": "CHEVIGNON best of men edt 100ML",
+   "group": "Parfemi",
+   "category": "Parfimisani proizvodi za muškarce",
+   "regular_price": 39.9,
+   "sale_price": 19.95,
+   "discount_pct": 50.0,
+   "valid_to": "2027-03-31",
+   "unit": "100ML",
+   "url": "https://cosmetics-market.com/products/chevignon-best-of-men-edt-100ml/92966",
+   "card_required": false,
+   "is_new": true,
    "suspicious": false
   },
   {
@@ -1248,7 +1328,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=8",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1269,6 +1349,22 @@
    "stale_since": "2026-11-08"
   },
   {
+   "store": "Idea",
+   "product_id": "4d82ffb16ac1",
+   "name": "MULLER PIVO 500ml",
+   "group": "Piće",
+   "category": "Piće",
+   "regular_price": 1.15,
+   "sale_price": 0.59,
+   "discount_pct": 48.7,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=40",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
    "store": "Voli",
    "product_id": "9852",
    "name": "Sapun Palmolive Milk & Honey 90 g",
@@ -1286,22 +1382,6 @@
   },
   {
    "store": "Idea",
-   "product_id": "ec92ff278f46",
-   "name": "ZAJEČARSKO PIVO 500ml",
-   "group": "Piće",
-   "category": "Piće",
-   "regular_price": 1.15,
-   "sale_price": 0.59,
-   "discount_pct": 48.7,
-   "valid_to": "2026-12-16",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=40",
-   "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
    "product_id": "7c31cebb9d09",
    "name": "BOMBONI negro Pionir 100g",
    "group": "Slatkiši i grickalice",
@@ -1313,7 +1393,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=7",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1345,7 +1425,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=8",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1361,7 +1441,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/4788",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1394,15 +1474,15 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/8418",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
    "store": "Idea",
-   "product_id": "0014e5cb07e9",
-   "name": "PALENTA sa sirom Dr. Oetker 55g",
-   "group": "Hljeb, tjestenina i žitarice",
-   "category": "Hljeb, tjestenina i žitarice",
+   "product_id": "288f3aec7f6a",
+   "name": "PILEĆA KREM SUPA Minute 54g",
+   "group": "Kozmetika i njega",
+   "category": "Namirnice i začini",
    "regular_price": 0.55,
    "sale_price": 0.29,
    "discount_pct": 47.3,
@@ -1426,7 +1506,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=2",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1442,7 +1522,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=7",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1474,7 +1554,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=51",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1490,7 +1570,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1506,24 +1586,8 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=40",
    "card_required": false,
-   "is_new": true,
-   "suspicious": true
-  },
-  {
-   "store": "Idea",
-   "product_id": "1ce1b2d71d9b",
-   "name": "ALPSKA KOBASICA Gavrilović kg",
-   "group": "Meso i riba",
-   "category": "Meso i riba",
-   "regular_price": 9.29,
-   "sale_price": 4.99,
-   "discount_pct": 46.3,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=4",
-   "card_required": false,
    "is_new": false,
-   "suspicious": false
+   "suspicious": true
   },
   {
    "store": "Voli",
@@ -1550,9 +1614,25 @@
    "regular_price": 3.69,
    "sale_price": 1.99,
    "discount_pct": 46.1,
-   "valid_to": "2026-12-10",
+   "valid_to": "2026-12-20",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/7748",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "18935",
+   "name": "Calvo tuna u biljnom ulju 4x65g",
+   "group": "Meso i riba",
+   "category": "Tuna",
+   "regular_price": 7.39,
+   "sale_price": 3.99,
+   "discount_pct": 46.0,
+   "valid_to": "2026-12-16",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/2652",
    "card_required": false,
    "is_new": false,
    "suspicious": false
@@ -1570,7 +1650,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1622,22 +1702,6 @@
    "suspicious": false
   },
   {
-   "store": "Voli",
-   "product_id": "9877",
-   "name": "Sapun camommile&vitamin E 90 g Palmolive",
-   "group": "Lična higijena",
-   "category": "Sapuni",
-   "regular_price": 1.09,
-   "sale_price": 0.59,
-   "discount_pct": 45.9,
-   "valid_to": "2026-12-31",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/4310",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
    "store": "Idea",
    "product_id": "f184fce5d0a7",
    "name": "KARAMELE lješnik Pionir 100g",
@@ -1652,6 +1716,22 @@
    "card_required": true,
    "is_new": false,
    "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "dc783d4caae5",
+   "name": "ŠUNKA U OMOTU Gavrilović kg",
+   "group": "Meso i riba",
+   "category": "Meso i riba",
+   "regular_price": 10.95,
+   "sale_price": 5.99,
+   "discount_pct": 45.3,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=2",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": true
   },
   {
    "store": "Kuća hemije",
@@ -1683,7 +1763,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=9",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1699,7 +1779,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=40",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
   },
   {
@@ -1715,7 +1795,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=40",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1731,7 +1811,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=19",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1763,7 +1843,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1800,22 +1880,6 @@
   },
   {
    "store": "Idea",
-   "product_id": "e2c70936c394",
-   "name": "TETA VIOLETA mystic, gold omekšivač 1,55l",
-   "group": "Domaćinstvo i čišćenje",
-   "category": "Domaćinstvo i čišćenje",
-   "regular_price": 5.35,
-   "sale_price": 2.99,
-   "discount_pct": 44.1,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=11",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
    "product_id": "7c74649aa0da",
    "name": "NIKŠIĆKO PIVO povratna ambalaža 500ml",
    "group": "Piće",
@@ -1827,7 +1891,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=1",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1843,7 +1907,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=38",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1891,7 +1955,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=7",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1907,7 +1971,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=15",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -1922,6 +1986,22 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=6",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "179355",
+   "name": "Pileći file mini 350g Yuhor",
+   "group": "Meso i riba",
+   "category": "Šunke i mortadele",
+   "regular_price": 2.99,
+   "sale_price": 1.69,
+   "discount_pct": 43.5,
+   "valid_to": "2026-12-19",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/7054",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -1956,7 +2036,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=51",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2004,7 +2084,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=38",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2020,7 +2100,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=36",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2052,7 +2132,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=18",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2084,7 +2164,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2116,7 +2196,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=6",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2131,22 +2211,6 @@
    "valid_to": "2026-12-31",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/1978",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
-   "product_id": "dc783d4caae5",
-   "name": "ŠUNKA U OMOTU Gavrilović kg",
-   "group": "Meso i riba",
-   "category": "Meso i riba",
-   "regular_price": 10.39,
-   "sale_price": 5.99,
-   "discount_pct": 42.4,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=4",
    "card_required": false,
    "is_new": false,
    "suspicious": false
@@ -2232,7 +2296,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=42",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2248,7 +2312,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=14",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2264,7 +2328,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=8",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2296,7 +2360,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=12",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2312,7 +2376,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=17",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2328,7 +2392,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=40",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2360,7 +2424,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=44",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
   },
   {
@@ -2376,14 +2440,14 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/6492",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
    "store": "Idea",
-   "product_id": "dc3abfbed931",
-   "name": "ORNEL omekšivačza vešwish, no1, 1,5l",
-   "group": "Domaćinstvo i čišćenje",
+   "product_id": "08fa7138faa6",
+   "name": "ORNEL omekšivač za veš wish, no1, 1,5l",
+   "group": "Odjeća i ostalo",
    "category": "Domaćinstvo i čišćenje",
    "regular_price": 5.09,
    "sale_price": 2.99,
@@ -2408,7 +2472,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=2",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2424,38 +2488,6 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
-   "product_id": "8bafecda1389",
-   "name": "VIOLETA toalet papir strong & soft 24kom",
-   "group": "Domaćinstvo i čišćenje",
-   "category": "Domaćinstvo i čišćenje",
-   "regular_price": 5.89,
-   "sale_price": 3.49,
-   "discount_pct": 40.8,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=11",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Voli",
-   "product_id": "186738",
-   "name": "Vitanova coko jagoda 30g Pionir",
-   "group": "Slatkiši i grickalice",
-   "category": "Barovi i impulsi",
-   "regular_price": 0.59,
-   "sale_price": 0.35,
-   "discount_pct": 40.7,
-   "valid_to": "2026-12-31",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/7321",
-   "card_required": false,
    "is_new": false,
    "suspicious": false
   },
@@ -2520,22 +2552,6 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=32",
    "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
-   "product_id": "b252d73afa60",
-   "name": "VOĆNI NEKTAR breskva Happy day Rauch 1,5l",
-   "group": "Piće",
-   "category": "Piće",
-   "regular_price": 3.35,
-   "sale_price": 1.99,
-   "discount_pct": 40.6,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=9",
-   "card_required": false,
    "is_new": false,
    "suspicious": false
   },
@@ -2552,7 +2568,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=3",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2568,7 +2584,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=15",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2664,7 +2680,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=42",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2680,7 +2696,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=5",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -2909,6 +2925,54 @@
   },
   {
    "store": "Cosmetics",
+   "product_id": "144541",
+   "name": "CARVEN COLLECTION Paris Alexandrie edp 100ML",
+   "group": "Parfemi",
+   "category": "Parfimisani proizvodi za muškarce",
+   "regular_price": 183.9,
+   "sale_price": 110.34,
+   "discount_pct": 40.0,
+   "valid_to": "2027-03-31",
+   "unit": "100ML",
+   "url": "https://cosmetics-market.com/products/carven-collection-paris-alexandrie-edp-100ml/144541",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
+   "product_id": "144543",
+   "name": "CARVEN COLLECTION Paris tanger edp 100ML",
+   "group": "Parfemi",
+   "category": "Parfimisani proizvodi za muškarce",
+   "regular_price": 183.9,
+   "sale_price": 110.34,
+   "discount_pct": 40.0,
+   "valid_to": "2027-03-31",
+   "unit": "100ML",
+   "url": "https://cosmetics-market.com/products/carven-collection-paris-tanger-edp-100ml/144543",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
+   "product_id": "144554",
+   "name": "CHEVIGNON togs unlimited white edt 100ML",
+   "group": "Parfemi",
+   "category": "Parfimisani proizvodi za muškarce",
+   "regular_price": 39.9,
+   "sale_price": 23.94,
+   "discount_pct": 40.0,
+   "valid_to": "2027-03-31",
+   "unit": "100ML",
+   "url": "https://cosmetics-market.com/products/chevignon-togs-unlimited-white-edt-100ml/144554",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
    "product_id": "152905",
    "name": "DOLCE&GABBANA intenso EDP man 125ML",
    "group": "Parfemi",
@@ -2988,22 +3052,6 @@
    "suspicious": false
   },
   {
-   "store": "Idea",
-   "product_id": "e60a1e01ef6e",
-   "name": "GAZIRANA VODA Sarajevski kiseljak 1,5l",
-   "group": "Piće",
-   "category": "Piće",
-   "regular_price": 1.15,
-   "sale_price": 0.69,
-   "discount_pct": 40.0,
-   "valid_to": "2026-12-16",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=38",
-   "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
    "store": "Cosmetics",
    "product_id": "150348",
    "name": "GILLETTE brijač blue II plus ultragrip blister",
@@ -3080,7 +3128,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=46",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3112,7 +3160,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=7",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3128,7 +3176,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=18",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3149,8 +3197,24 @@
   },
   {
    "store": "Idea",
-   "product_id": "31b0414d187a",
-   "name": "CRVENO VINO Orpheline Kovačević0,75l",
+   "product_id": "90ab7e46426e",
+   "name": "VOĆNI NEKTAR ananas Pfanner 2l",
+   "group": "Piće",
+   "category": "Piće",
+   "regular_price": 1.15,
+   "sale_price": 0.69,
+   "discount_pct": 40.0,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=38",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "9a4b39ec48f2",
+   "name": "CRVENO VINO Orpheline Kovačević 0,75l",
    "group": "Piće",
    "category": "Piće",
    "regular_price": 9.59,
@@ -3161,7 +3225,7 @@
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=41",
    "card_required": false,
    "is_new": true,
-   "suspicious": false
+   "suspicious": true
   },
   {
    "store": "Idea",
@@ -3176,7 +3240,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=32",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3192,7 +3256,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=51",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3208,7 +3272,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=51",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3224,7 +3288,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3240,7 +3304,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=41",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3261,8 +3325,8 @@
   },
   {
    "store": "Idea",
-   "product_id": "f164a9602dac",
-   "name": "OGXšampon, balzam za kosu više vrsta, 385ml",
+   "product_id": "bda5b6bbc05c",
+   "name": "OGX šampon, balzam za kosu više vrsta, 385ml",
    "group": "Lična higijena",
    "category": "Lična higijena",
    "regular_price": 9.85,
@@ -3356,6 +3420,22 @@
    "suspicious": false
   },
   {
+   "store": "Voli",
+   "product_id": "5982",
+   "name": "Gummy bears 100 g Pionir",
+   "group": "Slatkiši i grickalice",
+   "category": "Bomboni i karamele",
+   "regular_price": 1.29,
+   "sale_price": 0.79,
+   "discount_pct": 38.8,
+   "valid_to": "2026-12-31",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/3458",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
    "store": "Idea",
    "product_id": "c42380af8083",
    "name": "KOBASICA posebna, pileća Carnex 800g",
@@ -3368,7 +3448,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=14",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3400,7 +3480,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=6",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3416,7 +3496,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=47",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3448,7 +3528,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=45",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3496,6 +3576,22 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=25",
    "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "3175e9725335",
+   "name": "OSVJEŽAVAJUĆE PIĆE jabuka Fructal 750ml",
+   "group": "Piće",
+   "category": "Piće",
+   "regular_price": 0.89,
+   "sale_price": 0.55,
+   "discount_pct": 38.2,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=39",
+   "card_required": false,
    "is_new": true,
    "suspicious": false
   },
@@ -3511,6 +3607,22 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=47",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "a907415d7630",
+   "name": "7UP 1,5l",
+   "group": "Piće",
+   "category": "Piće",
+   "regular_price": 3.05,
+   "sale_price": 1.89,
+   "discount_pct": 38.0,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=38",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -3533,8 +3645,8 @@
   },
   {
    "store": "Idea",
-   "product_id": "d9155314a3f6",
-   "name": "LEDENIČAJ breskva Xixo 250ml",
+   "product_id": "0b07263c0402",
+   "name": "LEDENI ČAJ breskva Xixo 250ml",
    "group": "Piće",
    "category": "Piće",
    "regular_price": 0.79,
@@ -3543,22 +3655,6 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=39",
-   "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
-   "product_id": "3df7ef717e1a",
-   "name": "VOĆNI NEKTAR multivitamin Pfanner 2l",
-   "group": "Piće",
-   "category": "Piće",
-   "regular_price": 3.05,
-   "sale_price": 1.89,
-   "discount_pct": 38.0,
-   "valid_to": "2026-12-16",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=38",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -3576,7 +3672,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=14",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3592,7 +3688,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=39",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3629,38 +3725,6 @@
    "suspicious": false
   },
   {
-   "store": "Voli",
-   "product_id": "6059",
-   "name": "Sir Zdenka 140 g 35% mliječne masti classic",
-   "group": "Mliječni proizvodi i jaja",
-   "category": "Tost i topljeni sirevi",
-   "regular_price": 3.19,
-   "sale_price": 1.99,
-   "discount_pct": 37.6,
-   "valid_to": "2026-12-12",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/3473",
-   "card_required": false,
-   "is_new": true,
-   "suspicious": true
-  },
-  {
-   "store": "Idea",
-   "product_id": "ca3f2cd71d39",
-   "name": "SENDVIČ KOBASICA Pik kg",
-   "group": "Meso i riba",
-   "category": "Meso i riba",
-   "regular_price": 15.99,
-   "sale_price": 9.99,
-   "discount_pct": 37.5,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=4",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
    "store": "Idea",
    "product_id": "a595549d2985",
    "name": "ČARŠAV Kenty 180x200+25cm",
@@ -3673,7 +3737,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=51",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3737,7 +3801,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=8",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3753,7 +3817,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=14",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3769,7 +3833,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=42",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
   },
   {
@@ -3777,7 +3841,7 @@
    "product_id": "44aaa234fe07",
    "name": "BOROTALCO roll on, dezodorans original 50ml, 150ml",
    "group": "Lična higijena",
-   "category": "Kozmetika i njega",
+   "category": "Lična higijena",
    "regular_price": 4.59,
    "sale_price": 2.89,
    "discount_pct": 37.0,
@@ -3785,23 +3849,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Voli",
-   "product_id": "204141",
-   "name": "Dimljena pileća prsa u mrežici 1kg Yuhor",
-   "group": "Meso i riba",
-   "category": "Bareni suhomesnati proizvodi",
-   "regular_price": 9.99,
-   "sale_price": 6.29,
-   "discount_pct": 37.0,
-   "valid_to": "2026-12-16",
-   "unit": "kg",
-   "url": "https://www.voli.me/proizvod/7452",
-   "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3817,7 +3865,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=14",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3833,7 +3881,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/6493",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3849,7 +3897,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/8259",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3861,9 +3909,57 @@
    "regular_price": 5.85,
    "sale_price": 3.69,
    "discount_pct": 36.9,
-   "valid_to": "2026-12-12",
+   "valid_to": "2027-01-12",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/3915",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": true
+  },
+  {
+   "store": "Voli",
+   "product_id": "36391",
+   "name": "Jetrena pašteta 150g Yuhor",
+   "group": "Meso i riba",
+   "category": "Paštete",
+   "regular_price": 1.25,
+   "sale_price": 0.79,
+   "discount_pct": 36.8,
+   "valid_to": "2026-12-31",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/7229",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": true
+  },
+  {
+   "store": "Idea",
+   "product_id": "3861697baab6",
+   "name": "KREMNI NAMAZ više vrsta Nocilla 180g",
+   "group": "Kozmetika i njega",
+   "category": "Slatkiši i grickalice",
+   "regular_price": 3.15,
+   "sale_price": 1.99,
+   "discount_pct": 36.8,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=33",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "22095",
+   "name": "Pileća pašteta 150g Yuhor",
+   "group": "Meso i riba",
+   "category": "Paštete",
+   "regular_price": 1.25,
+   "sale_price": 0.79,
+   "discount_pct": 36.8,
+   "valid_to": "2026-12-31",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/7216",
    "card_required": false,
    "is_new": false,
    "suspicious": true
@@ -3897,7 +3993,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/4304",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -3913,7 +4009,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
   },
   {
@@ -3929,7 +4025,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=32",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4057,7 +4153,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4073,7 +4169,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4121,7 +4217,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/78",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4137,7 +4233,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/35",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4153,7 +4249,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=24",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4165,7 +4261,7 @@
    "regular_price": 4.69,
    "sale_price": 2.99,
    "discount_pct": 36.3,
-   "valid_to": "2026-12-12",
+   "valid_to": "2027-01-12",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/3929",
    "card_required": false,
@@ -4181,7 +4277,7 @@
    "regular_price": 4.69,
    "sale_price": 2.99,
    "discount_pct": 36.3,
-   "valid_to": "2026-12-12",
+   "valid_to": "2027-01-12",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/3930",
    "card_required": false,
@@ -4197,7 +4293,7 @@
    "regular_price": 4.69,
    "sale_price": 2.99,
    "discount_pct": 36.3,
-   "valid_to": "2026-12-12",
+   "valid_to": "2027-01-12",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/3945",
    "card_required": false,
@@ -4205,25 +4301,9 @@
    "suspicious": false
   },
   {
-   "store": "Voli",
-   "product_id": "62081",
-   "name": "Dezodorans invisible black & white men 150 ml Nivea",
-   "group": "Lična higijena",
-   "category": "DEO",
-   "regular_price": 4.69,
-   "sale_price": 2.99,
-   "discount_pct": 36.3,
-   "valid_to": "2026-12-12",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/3491",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
    "store": "Idea",
-   "product_id": "aa6df7f7ce78",
-   "name": "KEKS kakao i lješnik Preziosi Lazzaroni 300g",
+   "product_id": "d660810c5d2a",
+   "name": "ROLNICE kakao, šumsko voće Antonelli 250g",
    "group": "Piće",
    "category": "Slatkiši i grickalice",
    "regular_price": 2.65,
@@ -4233,7 +4313,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=9",
    "card_required": false,
-   "is_new": false,
+   "is_new": true,
    "suspicious": false
   },
   {
@@ -4249,7 +4329,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=6",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4261,7 +4341,7 @@
    "regular_price": 1.55,
    "sale_price": 0.99,
    "discount_pct": 36.1,
-   "valid_to": "2026-12-12",
+   "valid_to": "2027-01-12",
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/4293",
    "card_required": false,
@@ -4345,7 +4425,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=3",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4360,6 +4440,22 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=7",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "14308",
+   "name": "Deterdžent za veš  Bioaktiv cool fresh 3kg Saponia",
+   "group": "Domaćinstvo i čišćenje",
+   "category": "Pranje veša",
+   "regular_price": 7.09,
+   "sale_price": 4.55,
+   "discount_pct": 35.8,
+   "valid_to": "2026-12-15",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/6113",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -4377,23 +4473,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/1495",
    "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
-   "product_id": "805094bcfcb2",
-   "name": "DIMLJENI SIR Katunjanka kg",
-   "group": "Mliječni proizvodi i jaja",
-   "category": "Mliječni proizvodi i jaja",
-   "regular_price": 4.65,
-   "sale_price": 2.99,
-   "discount_pct": 35.7,
-   "valid_to": "2026-12-16",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=29",
-   "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4409,6 +4489,54 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "ce9d6dae363b",
+   "name": "KOBASICA specijal, pileća Dobar dan, Neoplanta 800g",
+   "group": "Meso i riba",
+   "category": "Meso i riba",
+   "regular_price": 4.65,
+   "sale_price": 2.99,
+   "discount_pct": 35.7,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=29",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "2a968c9675ea",
+   "name": "OSVJEŽAVAJUĆE PIĆE pomorandža Fructal, 1l",
+   "group": "Piće",
+   "category": "Piće",
+   "regular_price": 4.65,
+   "sale_price": 2.99,
+   "discount_pct": 35.7,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=39",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "8be6963e3f24",
+   "name": "PRŠUTA GOVEĐA Franca kg",
+   "group": "Meso i riba",
+   "category": "Meso i riba",
+   "regular_price": 27.99,
+   "sale_price": 17.99,
+   "discount_pct": 35.7,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=1",
+   "card_required": false,
    "is_new": true,
    "suspicious": false
   },
@@ -4446,8 +4574,8 @@
   },
   {
    "store": "Idea",
-   "product_id": "8d787482173a",
-   "name": "OSVJEŽAVAJUĆE PIĆE jabuka Fructal 750ml",
+   "product_id": "a87665190cbd",
+   "name": "OSVJEŽAVAJUĆE PIĆE tutty frutty Xixo 250ml",
    "group": "Piće",
    "category": "Piće",
    "regular_price": 2.15,
@@ -4507,13 +4635,13 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
    "store": "Voli",
-   "product_id": "213466",
-   "name": "Ariel pods 30kom color",
+   "product_id": "213454",
+   "name": "Ariel liquid ms40 pranja 1.8l",
    "group": "Domaćinstvo i čišćenje",
    "category": "Pranje veša",
    "regular_price": 13.85,
@@ -4521,9 +4649,9 @@
    "discount_pct": 35.1,
    "valid_to": "2026-12-31",
    "unit": "kom",
-   "url": "https://www.voli.me/proizvod/8237",
+   "url": "https://www.voli.me/proizvod/8235",
    "card_required": false,
-   "is_new": false,
+   "is_new": true,
    "suspicious": false
   },
   {
@@ -4544,22 +4672,6 @@
   },
   {
    "store": "Idea",
-   "product_id": "7f1c0af3934e",
-   "name": "FINISH tablete za mašinsko pranje posuđa all in 1, quantum all in 1 72kom, 94kom",
-   "group": "Domaćinstvo i čišćenje",
-   "category": "Domaćinstvo i čišćenje",
-   "regular_price": 21.39,
-   "sale_price": 13.89,
-   "discount_pct": 35.1,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=11",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
    "product_id": "e75123854430",
    "name": "GRANIČARSKA KOBASICA Gavrilović kg",
    "group": "Meso i riba",
@@ -4571,8 +4683,24 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=3",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
+  },
+  {
+   "store": "Idea",
+   "product_id": "b54f740ad422",
+   "name": "PERFETTO tečni deterdžent 5l",
+   "group": "Domaćinstvo i čišćenje",
+   "category": "Domaćinstvo i čišćenje",
+   "regular_price": 21.39,
+   "sale_price": 13.89,
+   "discount_pct": 35.1,
+   "valid_to": "2026-12-19",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=11",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
   },
   {
    "store": "Cosmetics",
@@ -4603,7 +4731,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4688,6 +4816,54 @@
   },
   {
    "store": "Cosmetics",
+   "product_id": "151703",
+   "name": "HAIR TREND balzam za njegu brade 100ML",
+   "group": "Kozmetika i njega",
+   "category": "Proizvodi za njegu lica",
+   "regular_price": 9.99,
+   "sale_price": 6.49,
+   "discount_pct": 35.0,
+   "valid_to": "2027-03-31",
+   "unit": "100ML",
+   "url": "https://cosmetics-market.com/products/hair-trend-balzam-za-njegu-brade-100ml/151703",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
+   "product_id": "151705",
+   "name": "HAIR TREND set za njegu brade",
+   "group": "Kozmetika i njega",
+   "category": "Proizvodi za njegu lica",
+   "regular_price": 21.24,
+   "sale_price": 13.81,
+   "discount_pct": 35.0,
+   "valid_to": "2027-03-31",
+   "unit": null,
+   "url": "https://cosmetics-market.com/products/hair-trend-set-za-njegu-brade/151705",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
+   "product_id": "151701",
+   "name": "HAIR TREND ulje za kosu-bradu 30ML",
+   "group": "Kozmetika i njega",
+   "category": "Proizvodi za njegu lica",
+   "regular_price": 11.99,
+   "sale_price": 7.79,
+   "discount_pct": 35.0,
+   "valid_to": "2027-03-31",
+   "unit": "30ML",
+   "url": "https://cosmetics-market.com/products/hair-trend-ulje-za-kosu-bradu-30ml/151701",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Cosmetics",
    "product_id": "164639",
    "name": "RIIFFS ateeq EDP man 100ML",
    "group": "Parfemi",
@@ -4731,7 +4907,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=33",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4859,7 +5035,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/1390",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4939,7 +5115,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=18",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -4987,7 +5163,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/843",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5003,7 +5179,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/842",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5019,7 +5195,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/840",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5035,7 +5211,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/841",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5051,7 +5227,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5067,13 +5243,13 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
    "store": "Idea",
-   "product_id": "dddfb3372bff",
-   "name": "BIJELO VINO Orpheline Kovačević0,75l",
+   "product_id": "7cd7986b66fa",
+   "name": "BIJELO VINO Orpheline Kovačević 0,75l",
    "group": "Piće",
    "category": "Piće",
    "regular_price": 9.09,
@@ -5104,6 +5280,22 @@
   },
   {
    "store": "Idea",
+   "product_id": "ad17a6d86f0e",
+   "name": "KOCKE ZA POTPALU Flammat, 48kom",
+   "group": "Domaćinstvo i čišćenje",
+   "category": "Domaćinstvo i čišćenje",
+   "regular_price": 6.05,
+   "sale_price": 3.99,
+   "discount_pct": 34.1,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
    "product_id": "1c86ab8c0631",
    "name": "MIXA mlijeko za tijelo cica repair, hyaluronic 400ml",
    "group": "Mliječni proizvodi i jaja",
@@ -5115,7 +5307,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5147,7 +5339,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=45",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5163,7 +5355,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=33",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5195,15 +5387,15 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=12",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
    "store": "Idea",
-   "product_id": "e04ead0b7986",
-   "name": "PALENTA instant Dr. Oetker 60g",
-   "group": "Hljeb, tjestenina i žitarice",
-   "category": "Hljeb, tjestenina i žitarice",
+   "product_id": "77b084ee242b",
+   "name": "SUPA kokošija, goveđa sa tjesteninom Podravka, 62g, 65g",
+   "group": "Meso i riba",
+   "category": "Namirnice i začini",
    "regular_price": 0.89,
    "sale_price": 0.59,
    "discount_pct": 33.7,
@@ -5227,7 +5419,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=7",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5243,23 +5435,23 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=43",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
-   "store": "Voli",
-   "product_id": "36391",
-   "name": "Jetrena pašteta 150g Yuhor",
+   "store": "Idea",
+   "product_id": "d049fd8a3172",
+   "name": "DODATAK JELU grill riba, piletina Šafram 60g",
    "group": "Meso i riba",
-   "category": "Paštete",
-   "regular_price": 1.19,
-   "sale_price": 0.79,
+   "category": "Namirnice i začini",
+   "regular_price": 1.49,
+   "sale_price": 0.99,
    "discount_pct": 33.6,
-   "valid_to": "2026-12-31",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/7229",
+   "valid_to": "2026-12-19",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=6",
    "card_required": false,
-   "is_new": false,
+   "is_new": true,
    "suspicious": false
   },
   {
@@ -5291,23 +5483,23 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=23",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
-   "store": "Voli",
-   "product_id": "22095",
-   "name": "Pileća pašteta 150g Yuhor",
-   "group": "Meso i riba",
-   "category": "Paštete",
-   "regular_price": 1.19,
-   "sale_price": 0.79,
+   "store": "Idea",
+   "product_id": "d8e0f65d354e",
+   "name": "PERFETTO toalet papir troslojni 10kom",
+   "group": "Domaćinstvo i čišćenje",
+   "category": "Domaćinstvo i čišćenje",
+   "regular_price": 5.65,
+   "sale_price": 3.75,
    "discount_pct": 33.6,
-   "valid_to": "2026-12-31",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/7216",
+   "valid_to": "2026-12-19",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=1",
    "card_required": false,
-   "is_new": false,
+   "is_new": true,
    "suspicious": false
   },
   {
@@ -5323,7 +5515,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=6",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5360,22 +5552,6 @@
   },
   {
    "store": "Idea",
-   "product_id": "1299a1976d86",
-   "name": "ČIPS Pringles više vrsta 125g",
-   "group": "Slatkiši i grickalice",
-   "category": "Slatkiši i grickalice",
-   "regular_price": 5.65,
-   "sale_price": 3.75,
-   "discount_pct": 33.6,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=1",
-   "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
    "product_id": "2bfa19476fb5",
    "name": "ARF osvježivač za wc školjku limun 3x55g",
    "group": "Domaćinstvo i čišćenje",
@@ -5387,7 +5563,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5411,7 +5587,7 @@
    "product_id": "27c751d20df5",
    "name": "JOHNSONS baby šampon 750ml",
    "group": "Bebe i djeca",
-   "category": "Kozmetika i njega",
+   "category": "Bebe i djeca",
    "regular_price": 5.25,
    "sale_price": 3.49,
    "discount_pct": 33.5,
@@ -5419,6 +5595,22 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "167718",
+   "name": "Kikiriki suvo pečeni uljani slani 200 g Dobro",
+   "group": "Namirnice i začini",
+   "category": "Apetisani",
+   "regular_price": 1.79,
+   "sale_price": 1.19,
+   "discount_pct": 33.5,
+   "valid_to": "2026-12-31",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/2024",
+   "card_required": false,
    "is_new": true,
    "suspicious": false
   },
@@ -5435,7 +5627,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=43",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5451,7 +5643,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=45",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5467,7 +5659,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=2",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5483,7 +5675,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=32",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5579,7 +5771,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=15",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5611,7 +5803,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/3271",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5627,7 +5819,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5643,7 +5835,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=47",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5771,7 +5963,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/6996",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5787,7 +5979,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/7018",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5840,8 +6032,8 @@
   },
   {
    "store": "Idea",
-   "product_id": "770fa5be094f",
-   "name": "FAIRY deterdžent za pranje posuđa više vrsta 1,35l",
+   "product_id": "db6b1957e29a",
+   "name": "FINISH tablete za mašinsko pranje posuđa all in 1, quantum all in 1 72kom, 94kom",
    "group": "Domaćinstvo i čišćenje",
    "category": "Domaćinstvo i čišćenje",
    "regular_price": 5.05,
@@ -5851,7 +6043,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=11",
    "card_required": false,
-   "is_new": false,
+   "is_new": true,
    "suspicious": false
   },
   {
@@ -5868,6 +6060,22 @@
    "url": "https://cosmetics-market.com/products/prorapid-trake-za-sisanje-5x100/158519",
    "card_required": false,
    "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "9528b54a3b18",
+   "name": "PRŠUT šol extra K plus kg",
+   "group": "Meso i riba",
+   "category": "Meso i riba",
+   "regular_price": 5.49,
+   "sale_price": 3.69,
+   "discount_pct": 32.8,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=1",
+   "card_required": false,
+   "is_new": true,
    "suspicious": false
   },
   {
@@ -5899,7 +6107,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=41",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -5947,6 +6155,22 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/2735",
    "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "78c9b712765f",
+   "name": "ZAČIN C Centroproizvod 250g",
+   "group": "Namirnice i začini",
+   "category": "Namirnice i začini",
+   "regular_price": 1.85,
+   "sale_price": 1.25,
+   "discount_pct": 32.4,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=34",
+   "card_required": false,
    "is_new": true,
    "suspicious": false
   },
@@ -5963,6 +6187,22 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=14",
    "card_required": true,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "5337a1344e91",
+   "name": "MASLAC Dukat 250g",
+   "group": "Mliječni proizvodi i jaja",
+   "category": "Mliječni proizvodi i jaja",
+   "regular_price": 2.79,
+   "sale_price": 1.89,
+   "discount_pct": 32.3,
+   "valid_to": "2026-12-19",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=1",
+   "card_required": false,
    "is_new": true,
    "suspicious": false
   },
@@ -5984,32 +6224,16 @@
   },
   {
    "store": "Idea",
-   "product_id": "169c30ba5730",
-   "name": "PERFETTO toalet papir troslojni 10kom",
-   "group": "Domaćinstvo i čišćenje",
-   "category": "Domaćinstvo i čišćenje",
-   "regular_price": 2.79,
-   "sale_price": 1.89,
-   "discount_pct": 32.3,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=1",
-   "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Voli",
-   "product_id": "53197",
-   "name": "Spužvasta krpa 3 kom Perex",
-   "group": "Domaćinstvo i čišćenje",
-   "category": "Krpe i sunđeri",
+   "product_id": "f0b71caa80a0",
+   "name": "MAJONEZ K Plus 300ml",
+   "group": "Namirnice i začini",
+   "category": "Namirnice i začini",
    "regular_price": 2.05,
    "sale_price": 1.39,
    "discount_pct": 32.2,
-   "valid_to": "2026-12-12",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/3286",
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=35",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -6027,7 +6251,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6043,7 +6267,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=18",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6059,7 +6283,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=15",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6075,7 +6299,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=18",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6091,7 +6315,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=19",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6107,7 +6331,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=24",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6123,23 +6347,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=27",
    "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
-   "product_id": "986b3618338e",
-   "name": "SVINJSKA PLEĆKA bez kosti kg",
-   "group": "Meso i riba",
-   "category": "Meso i riba",
-   "regular_price": 22.05,
-   "sale_price": 14.99,
-   "discount_pct": 32.0,
-   "valid_to": "2026-12-16",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=1",
-   "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6160,6 +6368,22 @@
   },
   {
    "store": "Voli",
+   "product_id": "95775",
+   "name": "Voćni biskvit narandža 250 g Dobro",
+   "group": "Slatkiši i grickalice",
+   "category": "Biskviti i medenjaci",
+   "regular_price": 2.19,
+   "sale_price": 1.49,
+   "discount_pct": 32.0,
+   "valid_to": "2026-12-31",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/4231",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
    "product_id": "3890",
    "name": "Čvrsti sapun cream bar 90 g Dove",
    "group": "Lična higijena",
@@ -6176,22 +6400,6 @@
   },
   {
    "store": "Idea",
-   "product_id": "cb215e4c8c09",
-   "name": "BECUTAN vlažne maramice 72kom",
-   "group": "Lična higijena",
-   "category": "Bebe i djeca",
-   "regular_price": 1.89,
-   "sale_price": 1.29,
-   "discount_pct": 31.8,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=10",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
    "product_id": "e1eac0bb4700",
    "name": "PREKRIVAČ Home 160x220",
    "group": "Odjeća i ostalo",
@@ -6202,6 +6410,22 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=51",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "54379bca868a",
+   "name": "VLAŽNE MARAMICE Pampers 4x80kom",
+   "group": "Lična higijena",
+   "category": "Bebe i djeca",
+   "regular_price": 1.89,
+   "sale_price": 1.29,
+   "discount_pct": 31.8,
+   "valid_to": "2026-12-19",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=10",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -6251,7 +6475,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=19",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6267,7 +6491,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=1",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
   },
   {
@@ -6283,7 +6507,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=40",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
   },
   {
@@ -6299,7 +6523,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=20",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6315,7 +6539,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/2953",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6331,7 +6555,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=23",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6347,7 +6571,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=5",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6363,7 +6587,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=14",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6379,7 +6603,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=18",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6395,7 +6619,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=19",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6427,7 +6651,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=19",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6443,7 +6667,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=23",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6459,7 +6683,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=29",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6475,7 +6699,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=42",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6492,22 +6716,6 @@
    "url": "https://www.voli.me/proizvod/76",
    "card_required": false,
    "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Voli",
-   "product_id": "16656",
-   "name": "505 s crtom bomboni 100 g Kraš",
-   "group": "Slatkiši i grickalice",
-   "category": "Bomboni i karamele",
-   "regular_price": 1.15,
-   "sale_price": 0.79,
-   "discount_pct": 31.3,
-   "valid_to": "2026-12-31",
-   "unit": "kom",
-   "url": "https://www.voli.me/proizvod/1922",
-   "card_required": false,
-   "is_new": true,
    "suspicious": false
   },
   {
@@ -6539,8 +6747,24 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=37",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "2636",
+   "name": "Lovorov list 5 g Kotany",
+   "group": "Namirnice i začini",
+   "category": "Ostali začini",
+   "regular_price": 1.15,
+   "sale_price": 0.79,
+   "discount_pct": 31.3,
+   "valid_to": "2027-01-11",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/3017",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": true
   },
   {
    "store": "Voli",
@@ -6571,7 +6795,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=23",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6587,7 +6811,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=17",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6603,7 +6827,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=19",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6635,7 +6859,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/4053",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6715,13 +6939,29 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=28",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "2665",
+   "name": "Kari mješavina začina 50 g Kotany",
+   "group": "Namirnice i začini",
+   "category": "Ostali začini",
+   "regular_price": 2.45,
+   "sale_price": 1.69,
+   "discount_pct": 31.0,
+   "valid_to": "2027-01-11",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/3020",
+   "card_required": false,
+   "is_new": false,
    "suspicious": false
   },
   {
    "store": "Idea",
-   "product_id": "4f1197c6f860",
-   "name": "BECUTANšampon, kupka više vrsta, 400ml",
+   "product_id": "b2c5dcbeb412",
+   "name": "BECUTAN šampon, kupka više vrsta, 400ml",
    "group": "Lična higijena",
    "category": "Bebe i djeca",
    "regular_price": 3.89,
@@ -6730,6 +6970,38 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=44",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "2669",
+   "name": "Čili sa morskom soli 35 g u mlinu Kotanyi",
+   "group": "Namirnice i začini",
+   "category": "Ostali začini",
+   "regular_price": 3.89,
+   "sale_price": 2.69,
+   "discount_pct": 30.9,
+   "valid_to": "2027-01-11",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/3022",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "c637953d8e8f",
+   "name": "PALENTA instant Dr. Oetker 60g",
+   "group": "Hljeb, tjestenina i žitarice",
+   "category": "Hljeb, tjestenina i žitarice",
+   "regular_price": 6.49,
+   "sale_price": 4.49,
+   "discount_pct": 30.8,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=35",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -6752,22 +7024,6 @@
   },
   {
    "store": "Idea",
-   "product_id": "9f9bcf4eab41",
-   "name": "PIRINAČ arborio, cornaroli Lori, 1kg",
-   "group": "Hljeb, tjestenina i žitarice",
-   "category": "Hljeb, tjestenina i žitarice",
-   "regular_price": 6.49,
-   "sale_price": 4.49,
-   "discount_pct": 30.8,
-   "valid_to": "2026-12-16",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=35",
-   "card_required": false,
-   "is_new": true,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
    "product_id": "07a8ccf364e4",
    "name": "KUKURUZ ŠEĆERAC Hortex 400g",
    "group": "Namirnice i začini",
@@ -6779,7 +7035,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=24",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6795,7 +7051,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/7454",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6811,7 +7067,7 @@
    "unit": "kom",
    "url": "https://www.voli.me/proizvod/7455",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6832,38 +7088,6 @@
   },
   {
    "store": "Idea",
-   "product_id": "017483053656",
-   "name": "OSLIĆ bez glave Frozy 1kg",
-   "group": "Smrznuto",
-   "category": "Smrznuto",
-   "regular_price": 9.49,
-   "sale_price": 6.59,
-   "discount_pct": 30.6,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=6",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
-   "product_id": "4a6372931b27",
-   "name": "PAMPERS PANTS pelene više vrsta 38kom, 54kom",
-   "group": "Bebe i djeca",
-   "category": "Bebe i djeca",
-   "regular_price": 17.99,
-   "sale_price": 12.49,
-   "discount_pct": 30.6,
-   "valid_to": "2026-12-19",
-   "unit": null,
-   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=10",
-   "card_required": false,
-   "is_new": false,
-   "suspicious": false
-  },
-  {
-   "store": "Idea",
    "product_id": "b4f3386dab4a",
    "name": "PERETTO salvete 100kom",
    "group": "Domaćinstvo i čišćenje",
@@ -6874,6 +7098,38 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=45",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "b38d0e4ffc27",
+   "name": "POMFRIT Favorita 1kg",
+   "group": "Smrznuto",
+   "category": "Smrznuto",
+   "regular_price": 9.49,
+   "sale_price": 6.59,
+   "discount_pct": 30.6,
+   "valid_to": "2026-12-19",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/podgoricke-novosti-0712-1912/?page=6",
+   "card_required": false,
+   "is_new": true,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "1807",
+   "name": "Schweppes tonic water 0.33 lim",
+   "group": "Piće",
+   "category": "Gazirani sokovi",
+   "regular_price": 0.85,
+   "sale_price": 0.59,
+   "discount_pct": 30.6,
+   "valid_to": "2026-12-31",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/2585",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -6891,7 +7147,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=6",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6907,7 +7163,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=41",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6923,7 +7179,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=3",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6939,7 +7195,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=42",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -6955,7 +7211,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=45",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
   },
   {
@@ -7019,7 +7275,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=14",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -7034,6 +7290,22 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=28",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Voli",
+   "product_id": "196446",
+   "name": "Sir mladi slajs Mimolette 150g 3548 Isigny",
+   "group": "Mliječni proizvodi i jaja",
+   "category": "Ostali delikatesni sirevi",
+   "regular_price": 4.29,
+   "sale_price": 2.99,
+   "discount_pct": 30.3,
+   "valid_to": "2026-12-25",
+   "unit": "kom",
+   "url": "https://www.voli.me/proizvod/6333",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -7067,7 +7339,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=21",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -7147,7 +7419,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=53",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -7163,7 +7435,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=38",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -7195,15 +7467,15 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=15",
    "card_required": true,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
    "store": "Idea",
    "product_id": "ffc2e0aa2010",
    "name": "PRE WORKOUT SHOT lemon-lime Polleo sport 80ml",
-   "group": "Namirnice i začini",
-   "category": "Namirnice i začini",
+   "group": "Slatkiši i grickalice",
+   "category": "Slatkiši i grickalice",
    "regular_price": 2.85,
    "sale_price": 1.99,
    "discount_pct": 30.2,
@@ -7211,7 +7483,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=53",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -7227,7 +7499,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=53",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -7250,8 +7522,8 @@
    "store": "Idea",
    "product_id": "3154f857fdf9",
    "name": "CREATINE DIRECT lemon-lime, unflavoured Polleo sport, 105g",
-   "group": "Namirnice i začini",
-   "category": "Namirnice i začini",
+   "group": "Slatkiši i grickalice",
+   "category": "Slatkiši i grickalice",
    "regular_price": 14.29,
    "sale_price": 9.99,
    "discount_pct": 30.1,
@@ -7259,7 +7531,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=52",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": true
   },
   {
@@ -7323,7 +7595,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -7338,6 +7610,22 @@
    "valid_to": "2026-12-16",
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=50",
+   "card_required": false,
+   "is_new": false,
+   "suspicious": false
+  },
+  {
+   "store": "Idea",
+   "product_id": "4d2e279d62cf",
+   "name": "ROLNICE sa kremom Uniprom 500g",
+   "group": "Kozmetika i njega",
+   "category": "Smrznuto",
+   "regular_price": 3.85,
+   "sale_price": 2.69,
+   "discount_pct": 30.1,
+   "valid_to": "2026-12-16",
+   "unit": null,
+   "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=27",
    "card_required": false,
    "is_new": true,
    "suspicious": false
@@ -7387,7 +7675,7 @@
    "unit": null,
    "url": "https://cosmetics-market.com/products/boss-bottled-beyond-for-him-edp-50ml-edp-10ml/166485",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8027,7 +8315,7 @@
    "unit": null,
    "url": "https://catalog.idea.co.me/2026/decembar-2026/redovna-akcija-1012-1612/?page=1",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8043,7 +8331,7 @@
    "unit": "200ML",
    "url": "https://cosmetics-market.com/products/the-body-shop-mono-krema-za-brijanje-maca-aloe-200ml/149644",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8059,7 +8347,7 @@
    "unit": "50ML",
    "url": "https://cosmetics-market.com/products/the-body-shop-mono-krema-za-lice-guarana-coffe-man-50ml/149329",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8075,7 +8363,7 @@
    "unit": null,
    "url": "https://cosmetics-market.com/products/the-body-shop-set-g2-arber-duo/167493",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8091,7 +8379,7 @@
    "unit": null,
    "url": "https://cosmetics-market.com/products/the-body-shop-set-g2-shave-duo/167457",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8107,7 +8395,7 @@
    "unit": null,
    "url": "https://cosmetics-market.com/products/the-body-shop-set-g2-sweet-on-you-mist-21/167494",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8123,7 +8411,7 @@
    "unit": null,
    "url": "https://cosmetics-market.com/products/the-body-shop-set-g4-shea-51/167496",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8139,7 +8427,7 @@
    "unit": null,
    "url": "https://cosmetics-market.com/products/the-body-shop-shop-set-g4-british-rose-51/167495",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
@@ -8203,7 +8491,7 @@
    "unit": null,
    "url": "https://cosmetics-market.com/products/tom-ford-oud-wood-set-edp50ml-putni-sprej-10ml/152352",
    "card_required": false,
-   "is_new": true,
+   "is_new": false,
    "suspicious": false
   },
   {
